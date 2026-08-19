@@ -1,0 +1,416 @@
+# Copyright (C) TheSEO
+# This file is distributed under the GPLv2 or later.
+msgid ""
+msgstr ""
+"Project-Id-Version: AI Crawler Log and Content Signals by TheSEO\n"
+"Report-Msgid-Bugs-To: https://theseo.nl/contact/\n"
+"PO-Revision-Date: 2026-08-18 00:00+0200\n"
+"Last-Translator: TheSEO\n"
+"Language-Team: Nederlands\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"Language: nl_NL\n"
+"X-Domain: theseo-ai-crawlerlog\n"
+
+#: includes/class-theseo-crawlerlog-admin.php:302
+msgid "%1$s: %2$s fetches"
+msgstr "%1$s: %2$s ophalingen"
+
+#: includes/class-theseo-crawlerlog-admin.php:571
+msgid "30 days"
+msgstr "30 dagen"
+
+#: includes/class-theseo-crawlerlog-admin.php:573
+msgid "365 days"
+msgstr "365 dagen"
+
+#: includes/class-theseo-crawlerlog-admin.php:572
+msgid "90 days"
+msgstr "90 dagen"
+
+#: includes/class-theseo-crawlerlog-admin.php:428
+msgid "A content signal states what you prefer a crawler to do with your content after it has fetched it. It is a statement of preference and not a technical block, so it depends on the other party honouring it. The wording follows the Content Signals Policy, and the standardisation of these signals is still being worked out in the AIPREF working group of the IETF."
+msgstr "Een contentsignaal zegt wat jij wilt dat een crawler met je inhoud doet nadat hij hem heeft opgehaald. Het is een uitspraak over voorkeur en geen technische blokkade, dus het hangt ervan af of de andere partij zich eraan houdt. De formulering volgt de Content Signals Policy, en de standaardisatie van deze signalen wordt nog uitgewerkt in de AIPREF-werkgroep van de IETF."
+
+#: includes/class-theseo-crawlerlog-admin.php:582
+msgid "A daily job deletes lines that are older than this. Keeping everything is possible, but then the table grows without a limit."
+msgstr "Een dagelijkse taak verwijdert regels die ouder zijn dan dit. Alles bewaren kan, maar dan groeit de tabel zonder grens."
+
+#: includes/class-theseo-crawlerlog-admin.php:563
+msgid "A real crawler is never logged in. This only keeps your own tests out of the log when you set a crawler user agent in your browser."
+msgstr "Een echte crawler is nooit ingelogd. Dit houdt alleen je eigen tests uit het logboek als je in je browser een crawler-user-agent instelt."
+
+#: includes/class-theseo-crawlerlog-admin.php:664
+msgid "A request that is answered from a cache without running PHP cannot be logged by any plugin, this one included. Most caching plugins can be told not to serve a cached page to a given user agent. These are the user agents this plugin watches, ready to paste into that exclusion list."
+msgstr "Een verzoek dat uit een cache wordt beantwoord zonder dat PHP draait, kan geen enkele plugin loggen, deze ook niet. De meeste cacheplugins kun je vertellen dat ze een bepaalde user agent geen pagina uit de cache mogen geven. Dit zijn de user agents waar deze plugin op let, klaar om in die uitsluitlijst te plakken."
+
+#: includes/class-theseo-crawlerlog-admin.php:499
+msgid "A signal that is left at no statement is left out of robots.txt entirely, which is how the policy expresses that you neither grant nor restrict that use. The disallow column is a real crawl block and it is a different thing from a signal, so it is off everywhere until you switch it on."
+msgstr "Een signaal dat op geen uitspraak blijft staan, komt helemaal niet in robots.txt te staan. Zo drukt de policy uit dat je dat gebruik noch toestaat noch verbiedt. De kolom disallow is een echte crawlblokkade en dus iets anders dan een signaal, en staat daarom overal uit tot je hem aanzet."
+
+#: theseo-ai-crawlerlog.php:49
+msgid "AI Crawler Log needs PHP 7.4 or newer. This server runs PHP %s, so the plugin stays inactive."
+msgstr "AI Crawler Log heeft PHP 7.4 of nieuwer nodig. Deze server draait PHP %s, dus de plugin blijft uit."
+
+#: includes/class-theseo-crawlerlog-admin.php:538
+msgid "AI Crawler Log settings"
+msgstr "Instellingen AI Crawler Log"
+
+#: includes/class-theseo-crawlerlog-admin.php:42
+#: includes/class-theseo-crawlerlog-admin.php:43
+msgid "AI Crawlers"
+msgstr "AI-crawlers"
+
+#: includes/class-theseo-crawlerlog-admin.php:249
+msgid "AI crawler log"
+msgstr "AI-crawlerlogboek"
+
+#: includes/class-theseo-crawlerlog-admin.php:452
+msgid "Add the block below to the robots.txt that WordPress generates."
+msgstr "Voeg het blok hieronder toe aan de robots.txt die WordPress maakt."
+
+#: includes/class-theseo-crawlerlog-agents.php:395
+msgid "Added by you"
+msgstr "Door jou toegevoegd"
+
+#: includes/class-theseo-crawlerlog-agents.php:393
+msgid "Advertisement checks"
+msgstr "Controle van advertenties"
+
+#: includes/class-theseo-crawlerlog-admin.php:463
+msgid "Also disallow"
+msgstr "Ook blokkeren"
+
+#: includes/class-theseo-crawlerlog-admin.php:475
+msgid "Applies to every crawler that has no group of its own."
+msgstr "Geldt voor elke crawler die geen eigen groep heeft."
+
+#: includes/class-theseo-crawlerlog-admin.php:62
+#: includes/class-theseo-crawlerlog-admin.php:63
+#: includes/class-theseo-crawlerlog-admin.php:424
+msgid "Content signals"
+msgstr "Contentsignalen"
+
+#: includes/class-theseo-crawlerlog-admin.php:326
+msgid "Crawler"
+msgstr "Crawler"
+
+#: includes/class-theseo-crawlerlog-admin.php:356
+msgid "Crawlers"
+msgstr "Crawlers"
+
+#: includes/class-theseo-crawlerlog-admin.php:604
+msgid "Crawlers to watch"
+msgstr "Crawlers om op te letten"
+
+#: includes/class-theseo-crawlerlog-admin.php:586
+msgid "Default period"
+msgstr "Standaardperiode"
+
+#: includes/class-theseo-crawlerlog-admin.php:674
+msgid "Delete every logged line"
+msgstr "Verwijder elke gelogde regel"
+
+#: includes/class-theseo-crawlerlog-admin.php:668
+msgid "Delete the log"
+msgstr "Logboek verwijderen"
+
+#: includes/class-theseo-crawlerlog-admin.php:274
+msgid "Different crawlers"
+msgstr "Verschillende crawlers"
+
+#: includes/class-theseo-crawlerlog-admin.php:278
+msgid "Different pages"
+msgstr "Verschillende pagina's"
+
+#: includes/class-theseo-crawlerlog-admin.php:490
+msgid "Disallow: /"
+msgstr "Disallow: /"
+
+#: includes/class-theseo-crawlerlog-admin.php:386
+msgid "Download this period as CSV"
+msgstr "Deze periode als CSV downloaden"
+
+#: includes/class-theseo-crawlerlog-admin.php:415
+msgid "Every crawler"
+msgstr "Elke crawler"
+
+#: includes/class-theseo-crawlerlog-admin.php:160
+#: includes/class-theseo-crawlerlog-admin.php:593
+msgid "Everything"
+msgstr "Alles"
+
+#: includes/class-theseo-crawlerlog-admin.php:380
+msgid "Export"
+msgstr "Export"
+
+#: includes/class-theseo-crawlerlog-agents.php:392
+msgid "Fetched because a person asked"
+msgstr "Opgehaald omdat een mens erom vroeg"
+
+#: includes/class-theseo-crawlerlog-admin.php:327
+#: includes/class-theseo-crawlerlog-admin.php:355
+msgid "Fetches"
+msgstr "Ophalingen"
+
+#: includes/class-theseo-crawlerlog-admin.php:270
+msgid "Fetches by AI crawlers"
+msgstr "Ophalingen door AI-crawlers"
+
+#: includes/class-theseo-crawlerlog-admin.php:294
+msgid "Fetches per day"
+msgstr "Ophalingen per dag"
+
+#: includes/class-theseo-crawlerlog-admin.php:459
+msgid "Group"
+msgstr "Groep"
+
+#: includes/class-theseo-crawlerlog-admin.php:662
+msgid "If your site has a full page cache"
+msgstr "Als je site een paginacache heeft"
+
+#: includes/class-theseo-crawlerlog-admin.php:574
+msgid "Keep everything"
+msgstr "Alles bewaren"
+
+#: includes/class-theseo-crawlerlog-admin.php:567
+msgid "Keep the log for"
+msgstr "Logboek bewaren"
+
+#: includes/class-theseo-crawlerlog-admin.php:158
+#: includes/class-theseo-crawlerlog-admin.php:591
+msgid "Last 30 days"
+msgstr "Laatste 30 dagen"
+
+#: includes/class-theseo-crawlerlog-admin.php:157
+#: includes/class-theseo-crawlerlog-admin.php:590
+msgid "Last 7 days"
+msgstr "Laatste 7 dagen"
+
+#: includes/class-theseo-crawlerlog-admin.php:159
+#: includes/class-theseo-crawlerlog-admin.php:592
+msgid "Last 90 days"
+msgstr "Laatste 90 dagen"
+
+#: includes/class-theseo-crawlerlog-admin.php:282
+msgid "Last fetch"
+msgstr "Laatste ophaling"
+
+#: includes/class-theseo-crawlerlog-admin.php:329
+#: includes/class-theseo-crawlerlog-admin.php:357
+msgid "Last seen"
+msgstr "Laatst gezien"
+
+#: includes/class-theseo-crawlerlog-admin.php:53
+#: includes/class-theseo-crawlerlog-admin.php:54
+msgid "Log"
+msgstr "Logboek"
+
+#: includes/class-theseo-crawlerlog-admin.php:557
+msgid "Logged in users"
+msgstr "Ingelogde gebruikers"
+
+#: includes/class-theseo-crawlerlog-admin.php:548
+msgid "Logging"
+msgstr "Loggen"
+
+#: includes/class-theseo-crawlerlog-admin.php:254
+msgid "Logging is switched off, so nothing new is being recorded."
+msgstr "Loggen staat uit, dus er wordt niets nieuws vastgelegd."
+
+#: includes/class-theseo-crawlerlog-admin.php:561
+msgid "Never log a request from somebody who is logged in."
+msgstr "Log nooit een verzoek van iemand die ingelogd is."
+
+#: includes/class-theseo-crawlerlog-admin.php:316
+msgid "No fetch by a known AI crawler has been recorded in this period. That can simply mean none came by. It can also mean the requests never reach PHP, which happens when a full page cache or a reverse proxy answers them. The settings screen has the list of user agents you can exclude from your cache."
+msgstr "In deze periode is geen ophaling door een bekende AI-crawler vastgelegd. Dat kan gewoon betekenen dat er niemand langskwam. Het kan ook betekenen dat de verzoeken PHP nooit bereiken, wat gebeurt als een paginacache of een reverse proxy ze beantwoordt. Op het instellingenscherm staat de lijst met user agents die je van je cache kunt uitsluiten."
+
+#: includes/class-theseo-crawlerlog-admin.php:130
+#: includes/class-theseo-crawlerlog-admin.php:504
+msgid "Nothing is added to robots.txt while every group is set to no statement."
+msgstr "Er wordt niets aan robots.txt toegevoegd zolang elke groep op geen uitspraak staat."
+
+#: includes/class-theseo-crawlerlog-admin.php:334
+#: includes/class-theseo-crawlerlog-admin.php:362
+msgid "Nothing yet."
+msgstr "Nog niets."
+
+#: includes/class-theseo-crawlerlog-admin.php:387
+msgid "One line per fetch, newest first, at most 20000 lines."
+msgstr "Een regel per ophaling, nieuwste eerst, hoogstens 20000 regels."
+
+#: includes/class-theseo-crawlerlog-admin.php:630
+msgid "One per line. Letters, digits, a dot, an underscore, a hyphen and a space are allowed, at most 25 lines. Each line is looked for in the user agent header."
+msgstr "Een per regel. Letters, cijfers, een punt, een liggend streepje, een koppelteken en een spatie zijn toegestaan, hoogstens 25 regels. Elke regel wordt gezocht in de user agent-kop."
+
+#: includes/class-theseo-crawlerlog-admin.php:508
+msgid "Open robots.txt"
+msgstr "robots.txt openen"
+
+#: includes/class-theseo-crawlerlog-admin.php:255
+msgid "Open the settings"
+msgstr "Instellingen openen"
+
+#: includes/class-theseo-crawlerlog-admin.php:354
+msgid "Page"
+msgstr "Pagina"
+
+#: includes/class-theseo-crawlerlog-admin.php:328
+msgid "Pages"
+msgstr "Pagina's"
+
+#: includes/class-theseo-crawlerlog-admin.php:322
+msgid "Per crawler"
+msgstr "Per crawler"
+
+#: includes/class-theseo-crawlerlog-admin.php:659
+msgid "Per fetch one line: the name of the crawler from the list above, the address of the page without the query string, the HTTP status your server returned, and the moment. No IP address, no user agent string, no cookie, nothing in browser storage, and no outgoing request to anybody. The address of a visitor is used once, to count requests per minute, and only as a keyed hash in a value that expires within a minute."
+msgstr "Per ophaling een regel: de naam van de crawler uit de lijst hierboven, het adres van de pagina zonder queryreeks, de HTTP-status die je server teruggaf, en het tijdstip. Geen IP-adres, geen user agent-tekenreeks, geen cookie, niets in de browseropslag, en geen enkel uitgaand verzoek. Het adres van een bezoeker wordt een keer gebruikt, om verzoeken per minuut te tellen, en alleen als versleutelde hash in een waarde die binnen een minuut verdwijnt."
+
+#: includes/class-theseo-crawlerlog-admin.php:350
+msgid "Per page"
+msgstr "Per pagina"
+
+#: includes/class-theseo-crawlerlog-agents.php:394
+msgid "Public dataset"
+msgstr "Openbare dataset"
+
+#: includes/class-theseo-crawlerlog-admin.php:429
+msgid "Read the policy text"
+msgstr "Lees de tekst van de policy"
+
+#: includes/class-theseo-crawlerlog-admin.php:552
+msgid "Record a line when a known AI crawler fetches a page."
+msgstr "Leg een regel vast wanneer een bekende AI-crawler een pagina ophaalt."
+
+#: includes/class-theseo-crawlerlog-admin.php:635
+msgid "Save settings"
+msgstr "Instellingen opslaan"
+
+#: includes/class-theseo-crawlerlog-admin.php:507
+msgid "Save signals"
+msgstr "Signalen opslaan"
+
+#: includes/class-theseo-crawlerlog-admin.php:196
+msgid "Saved."
+msgstr "Opgeslagen."
+
+#: includes/class-theseo-crawlerlog-agents.php:391
+msgid "Search index"
+msgstr "Zoekindex"
+
+#: includes/class-theseo-crawlerlog-admin.php:71
+#: includes/class-theseo-crawlerlog-admin.php:72
+#: includes/class-theseo-crawlerlog-admin.php:90
+msgid "Settings"
+msgstr "Instellingen"
+
+#: includes/class-theseo-crawlerlog-admin.php:790
+msgid "The export could not be started."
+msgstr "De export kon niet worden gestart."
+
+#: includes/class-theseo-crawlerlog-admin.php:197
+msgid "The log has been emptied."
+msgstr "Het logboek is leeggemaakt."
+
+#: includes/class-theseo-crawlerlog-admin.php:643
+msgid "The log holds %1$s lines in the table %2$s of this WordPress installation."
+msgstr "Het logboek bevat %1$s regels in de tabel %2$s van deze WordPress-installatie."
+
+#: includes/class-theseo-crawlerlog-admin.php:261
+msgid "The log table is missing. Deactivate and activate the plugin once to create it."
+msgstr "De logtabel ontbreekt. Deactiveer en activeer de plugin een keer om hem aan te maken."
+
+#: includes/class-theseo-crawlerlog-admin.php:652
+msgid "The oldest line is from %s."
+msgstr "De oudste regel is van %s."
+
+#: includes/class-theseo-crawlerlog-admin.php:503
+msgid "The preview follows the choices above while you make them. What is shown here is exactly what is appended to robots.txt after you save."
+msgstr "Het voorbeeld volgt de keuzes hierboven terwijl je ze maakt. Wat hier staat is precies wat er na het opslaan aan robots.txt wordt toegevoegd."
+
+#: includes/class-theseo-crawlerlog-admin.php:675
+msgid "The settings stay. Deleting the plugin removes the table and the settings as well."
+msgstr "De instellingen blijven staan. De plugin verwijderen haalt ook de tabel en de instellingen weg."
+
+#: includes/class-theseo-crawlerlog-admin.php:434
+msgid "There is a real robots.txt file in the root of this site. WordPress serves that file as it is and never adds anything to it, so the block below will not be published. Copy it into that file by hand, or remove the file and let WordPress generate robots.txt."
+msgstr "Er staat een echt robots.txt-bestand in de wortel van deze site. WordPress serveert dat bestand zoals het is en voegt er nooit iets aan toe, dus het blok hieronder wordt niet gepubliceerd. Zet het met de hand in dat bestand, of verwijder het bestand en laat WordPress robots.txt maken."
+
+#: includes/class-theseo-crawlerlog-admin.php:131
+msgid "This deletes the whole log. There is no undo. Continue?"
+msgstr "Dit verwijdert het hele logboek. Terugdraaien kan niet. Doorgaan?"
+
+#: includes/class-theseo-crawlerlog-admin.php:393
+msgid "This is a log of fetches, nothing more. It does not say whether your site is quoted in ChatGPT, Perplexity or any other assistant, because that cannot be measured from your own server. A crawler is recognised by the user agent it sends, and a user agent can be claimed by anyone, so treat unusual peaks as a claim rather than as proof. Requests that never reach PHP, for example because a full page cache or a CDN answers them, are not in this log."
+msgstr "Dit is een logboek van ophalingen, meer niet. Het zegt niet of je site geciteerd wordt in ChatGPT, Perplexity of een andere assistent, want dat is vanaf je eigen server niet te meten. Een crawler wordt herkend aan de user agent die hij meestuurt, en die kan iedereen claimen, dus lees een vreemde piek als een bewering en niet als bewijs. Verzoeken die PHP nooit bereiken, bijvoorbeeld omdat een paginacache of een CDN ze beantwoordt, staan niet in dit logboek."
+
+#: includes/class-theseo-crawlerlog-admin.php:502
+msgid "This is what gets added"
+msgstr "Dit wordt er toegevoegd"
+
+#: includes/class-theseo-crawlerlog-admin.php:440
+msgid "This site is set to discourage search engines, so WordPress writes Disallow: / for every crawler. The signals below are still added, but they sit behind a closed door."
+msgstr "Deze site staat ingesteld om zoekmachines te ontmoedigen, dus WordPress schrijft Disallow: / voor elke crawler. De signalen hieronder worden nog steeds toegevoegd, maar ze staan achter een dichte deur."
+
+#: includes/class-theseo-crawlerlog-agents.php:390
+msgid "Training data"
+msgstr "Trainingsdata"
+
+#: includes/class-theseo-crawlerlog-admin.php:622
+msgid "Two of these exist only as a robots.txt group. Google-Extended and Applebot-Extended are never sent in a request, so they can be given a signal but can never turn up in the log."
+msgstr "Twee hiervan bestaan alleen als robots.txt-groep. Google-Extended en Applebot-Extended worden nooit in een verzoek meegestuurd, dus je kunt ze wel een signaal geven maar ze kunnen nooit in het logboek verschijnen."
+
+#: includes/class-theseo-crawlerlog-admin.php:638
+msgid "What is stored"
+msgstr "Wat er bewaard wordt"
+
+#: includes/class-theseo-crawlerlog-admin.php:391
+msgid "What this screen does not say"
+msgstr "Wat dit scherm niet zegt"
+
+#: includes/class-theseo-crawlerlog-admin.php:689
+#: includes/class-theseo-crawlerlog-admin.php:771
+msgid "You do not have permission to do this."
+msgstr "Je hebt geen rechten om dit te doen."
+
+#: includes/class-theseo-crawlerlog-admin.php:237
+#: includes/class-theseo-crawlerlog-admin.php:406
+#: includes/class-theseo-crawlerlog-admin.php:522
+msgid "You do not have permission to open this page."
+msgstr "Je hebt geen rechten om deze pagina te openen."
+
+#: includes/class-theseo-crawlerlog-admin.php:627
+msgid "Your own tokens"
+msgstr "Je eigen tokens"
+
+#: includes/class-theseo-crawlerlog-admin.php:461
+msgid "ai-input"
+msgstr "ai-input"
+
+#: includes/class-theseo-crawlerlog-admin.php:462
+msgid "ai-train"
+msgstr "ai-train"
+
+#: includes/class-theseo-crawlerlog-admin.php:483
+msgid "no"
+msgstr "nee"
+
+#: includes/class-theseo-crawlerlog-admin.php:481
+msgid "no statement"
+msgstr "geen uitspraak"
+
+#: includes/class-theseo-crawlerlog-admin.php:615
+msgid "robots.txt only, never appears in a request"
+msgstr "alleen robots.txt, komt nooit in een verzoek voor"
+
+#: includes/class-theseo-crawlerlog-admin.php:460
+msgid "search"
+msgstr "search"
+
+#: includes/class-theseo-crawlerlog-admin.php:482
+msgid "yes"
+msgstr "ja"

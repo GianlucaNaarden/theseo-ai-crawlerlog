@@ -1,0 +1,412 @@
+# Copyright (C) TheSEO
+# This file is distributed under the GPLv2 or later.
+msgid ""
+msgstr ""
+"Project-Id-Version: AI Crawler Log and Content Signals by TheSEO\n"
+"Report-Msgid-Bugs-To: https://theseo.nl/contact/\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"X-Domain: theseo-ai-crawlerlog\n"
+
+#: includes/class-theseo-crawlerlog-admin.php:302
+msgid "%1$s: %2$s fetches"
+msgstr ""
+
+#: includes/class-theseo-crawlerlog-admin.php:571
+msgid "30 days"
+msgstr ""
+
+#: includes/class-theseo-crawlerlog-admin.php:573
+msgid "365 days"
+msgstr ""
+
+#: includes/class-theseo-crawlerlog-admin.php:572
+msgid "90 days"
+msgstr ""
+
+#: includes/class-theseo-crawlerlog-admin.php:428
+msgid "A content signal states what you prefer a crawler to do with your content after it has fetched it. It is a statement of preference and not a technical block, so it depends on the other party honouring it. The wording follows the Content Signals Policy, and the standardisation of these signals is still being worked out in the AIPREF working group of the IETF."
+msgstr ""
+
+#: includes/class-theseo-crawlerlog-admin.php:582
+msgid "A daily job deletes lines that are older than this. Keeping everything is possible, but then the table grows without a limit."
+msgstr ""
+
+#: includes/class-theseo-crawlerlog-admin.php:563
+msgid "A real crawler is never logged in. This only keeps your own tests out of the log when you set a crawler user agent in your browser."
+msgstr ""
+
+#: includes/class-theseo-crawlerlog-admin.php:664
+msgid "A request that is answered from a cache without running PHP cannot be logged by any plugin, this one included. Most caching plugins can be told not to serve a cached page to a given user agent. These are the user agents this plugin watches, ready to paste into that exclusion list."
+msgstr ""
+
+#: includes/class-theseo-crawlerlog-admin.php:499
+msgid "A signal that is left at no statement is left out of robots.txt entirely, which is how the policy expresses that you neither grant nor restrict that use. The disallow column is a real crawl block and it is a different thing from a signal, so it is off everywhere until you switch it on."
+msgstr ""
+
+#: theseo-ai-crawlerlog.php:49
+msgid "AI Crawler Log needs PHP 7.4 or newer. This server runs PHP %s, so the plugin stays inactive."
+msgstr ""
+
+#: includes/class-theseo-crawlerlog-admin.php:538
+msgid "AI Crawler Log settings"
+msgstr ""
+
+#: includes/class-theseo-crawlerlog-admin.php:42
+#: includes/class-theseo-crawlerlog-admin.php:43
+msgid "AI Crawlers"
+msgstr ""
+
+#: includes/class-theseo-crawlerlog-admin.php:249
+msgid "AI crawler log"
+msgstr ""
+
+#: includes/class-theseo-crawlerlog-admin.php:452
+msgid "Add the block below to the robots.txt that WordPress generates."
+msgstr ""
+
+#: includes/class-theseo-crawlerlog-agents.php:395
+msgid "Added by you"
+msgstr ""
+
+#: includes/class-theseo-crawlerlog-agents.php:393
+msgid "Advertisement checks"
+msgstr ""
+
+#: includes/class-theseo-crawlerlog-admin.php:463
+msgid "Also disallow"
+msgstr ""
+
+#: includes/class-theseo-crawlerlog-admin.php:475
+msgid "Applies to every crawler that has no group of its own."
+msgstr ""
+
+#: includes/class-theseo-crawlerlog-admin.php:62
+#: includes/class-theseo-crawlerlog-admin.php:63
+#: includes/class-theseo-crawlerlog-admin.php:424
+msgid "Content signals"
+msgstr ""
+
+#: includes/class-theseo-crawlerlog-admin.php:326
+msgid "Crawler"
+msgstr ""
+
+#: includes/class-theseo-crawlerlog-admin.php:356
+msgid "Crawlers"
+msgstr ""
+
+#: includes/class-theseo-crawlerlog-admin.php:604
+msgid "Crawlers to watch"
+msgstr ""
+
+#: includes/class-theseo-crawlerlog-admin.php:586
+msgid "Default period"
+msgstr ""
+
+#: includes/class-theseo-crawlerlog-admin.php:674
+msgid "Delete every logged line"
+msgstr ""
+
+#: includes/class-theseo-crawlerlog-admin.php:668
+msgid "Delete the log"
+msgstr ""
+
+#: includes/class-theseo-crawlerlog-admin.php:274
+msgid "Different crawlers"
+msgstr ""
+
+#: includes/class-theseo-crawlerlog-admin.php:278
+msgid "Different pages"
+msgstr ""
+
+#: includes/class-theseo-crawlerlog-admin.php:490
+msgid "Disallow: /"
+msgstr ""
+
+#: includes/class-theseo-crawlerlog-admin.php:386
+msgid "Download this period as CSV"
+msgstr ""
+
+#: includes/class-theseo-crawlerlog-admin.php:415
+msgid "Every crawler"
+msgstr ""
+
+#: includes/class-theseo-crawlerlog-admin.php:160
+#: includes/class-theseo-crawlerlog-admin.php:593
+msgid "Everything"
+msgstr ""
+
+#: includes/class-theseo-crawlerlog-admin.php:380
+msgid "Export"
+msgstr ""
+
+#: includes/class-theseo-crawlerlog-agents.php:392
+msgid "Fetched because a person asked"
+msgstr ""
+
+#: includes/class-theseo-crawlerlog-admin.php:327
+#: includes/class-theseo-crawlerlog-admin.php:355
+msgid "Fetches"
+msgstr ""
+
+#: includes/class-theseo-crawlerlog-admin.php:270
+msgid "Fetches by AI crawlers"
+msgstr ""
+
+#: includes/class-theseo-crawlerlog-admin.php:294
+msgid "Fetches per day"
+msgstr ""
+
+#: includes/class-theseo-crawlerlog-admin.php:459
+msgid "Group"
+msgstr ""
+
+#: includes/class-theseo-crawlerlog-admin.php:662
+msgid "If your site has a full page cache"
+msgstr ""
+
+#: includes/class-theseo-crawlerlog-admin.php:574
+msgid "Keep everything"
+msgstr ""
+
+#: includes/class-theseo-crawlerlog-admin.php:567
+msgid "Keep the log for"
+msgstr ""
+
+#: includes/class-theseo-crawlerlog-admin.php:158
+#: includes/class-theseo-crawlerlog-admin.php:591
+msgid "Last 30 days"
+msgstr ""
+
+#: includes/class-theseo-crawlerlog-admin.php:157
+#: includes/class-theseo-crawlerlog-admin.php:590
+msgid "Last 7 days"
+msgstr ""
+
+#: includes/class-theseo-crawlerlog-admin.php:159
+#: includes/class-theseo-crawlerlog-admin.php:592
+msgid "Last 90 days"
+msgstr ""
+
+#: includes/class-theseo-crawlerlog-admin.php:282
+msgid "Last fetch"
+msgstr ""
+
+#: includes/class-theseo-crawlerlog-admin.php:329
+#: includes/class-theseo-crawlerlog-admin.php:357
+msgid "Last seen"
+msgstr ""
+
+#: includes/class-theseo-crawlerlog-admin.php:53
+#: includes/class-theseo-crawlerlog-admin.php:54
+msgid "Log"
+msgstr ""
+
+#: includes/class-theseo-crawlerlog-admin.php:557
+msgid "Logged in users"
+msgstr ""
+
+#: includes/class-theseo-crawlerlog-admin.php:548
+msgid "Logging"
+msgstr ""
+
+#: includes/class-theseo-crawlerlog-admin.php:254
+msgid "Logging is switched off, so nothing new is being recorded."
+msgstr ""
+
+#: includes/class-theseo-crawlerlog-admin.php:561
+msgid "Never log a request from somebody who is logged in."
+msgstr ""
+
+#: includes/class-theseo-crawlerlog-admin.php:316
+msgid "No fetch by a known AI crawler has been recorded in this period. That can simply mean none came by. It can also mean the requests never reach PHP, which happens when a full page cache or a reverse proxy answers them. The settings screen has the list of user agents you can exclude from your cache."
+msgstr ""
+
+#: includes/class-theseo-crawlerlog-admin.php:130
+#: includes/class-theseo-crawlerlog-admin.php:504
+msgid "Nothing is added to robots.txt while every group is set to no statement."
+msgstr ""
+
+#: includes/class-theseo-crawlerlog-admin.php:334
+#: includes/class-theseo-crawlerlog-admin.php:362
+msgid "Nothing yet."
+msgstr ""
+
+#: includes/class-theseo-crawlerlog-admin.php:387
+msgid "One line per fetch, newest first, at most 20000 lines."
+msgstr ""
+
+#: includes/class-theseo-crawlerlog-admin.php:630
+msgid "One per line. Letters, digits, a dot, an underscore, a hyphen and a space are allowed, at most 25 lines. Each line is looked for in the user agent header."
+msgstr ""
+
+#: includes/class-theseo-crawlerlog-admin.php:508
+msgid "Open robots.txt"
+msgstr ""
+
+#: includes/class-theseo-crawlerlog-admin.php:255
+msgid "Open the settings"
+msgstr ""
+
+#: includes/class-theseo-crawlerlog-admin.php:354
+msgid "Page"
+msgstr ""
+
+#: includes/class-theseo-crawlerlog-admin.php:328
+msgid "Pages"
+msgstr ""
+
+#: includes/class-theseo-crawlerlog-admin.php:322
+msgid "Per crawler"
+msgstr ""
+
+#: includes/class-theseo-crawlerlog-admin.php:659
+msgid "Per fetch one line: the name of the crawler from the list above, the address of the page without the query string, the HTTP status your server returned, and the moment. No IP address, no user agent string, no cookie, nothing in browser storage, and no outgoing request to anybody. The address of a visitor is used once, to count requests per minute, and only as a keyed hash in a value that expires within a minute."
+msgstr ""
+
+#: includes/class-theseo-crawlerlog-admin.php:350
+msgid "Per page"
+msgstr ""
+
+#: includes/class-theseo-crawlerlog-agents.php:394
+msgid "Public dataset"
+msgstr ""
+
+#: includes/class-theseo-crawlerlog-admin.php:429
+msgid "Read the policy text"
+msgstr ""
+
+#: includes/class-theseo-crawlerlog-admin.php:552
+msgid "Record a line when a known AI crawler fetches a page."
+msgstr ""
+
+#: includes/class-theseo-crawlerlog-admin.php:635
+msgid "Save settings"
+msgstr ""
+
+#: includes/class-theseo-crawlerlog-admin.php:507
+msgid "Save signals"
+msgstr ""
+
+#: includes/class-theseo-crawlerlog-admin.php:196
+msgid "Saved."
+msgstr ""
+
+#: includes/class-theseo-crawlerlog-agents.php:391
+msgid "Search index"
+msgstr ""
+
+#: includes/class-theseo-crawlerlog-admin.php:71
+#: includes/class-theseo-crawlerlog-admin.php:72
+#: includes/class-theseo-crawlerlog-admin.php:90
+msgid "Settings"
+msgstr ""
+
+#: includes/class-theseo-crawlerlog-admin.php:790
+msgid "The export could not be started."
+msgstr ""
+
+#: includes/class-theseo-crawlerlog-admin.php:197
+msgid "The log has been emptied."
+msgstr ""
+
+#: includes/class-theseo-crawlerlog-admin.php:643
+msgid "The log holds %1$s lines in the table %2$s of this WordPress installation."
+msgstr ""
+
+#: includes/class-theseo-crawlerlog-admin.php:261
+msgid "The log table is missing. Deactivate and activate the plugin once to create it."
+msgstr ""
+
+#: includes/class-theseo-crawlerlog-admin.php:652
+msgid "The oldest line is from %s."
+msgstr ""
+
+#: includes/class-theseo-crawlerlog-admin.php:503
+msgid "The preview follows the choices above while you make them. What is shown here is exactly what is appended to robots.txt after you save."
+msgstr ""
+
+#: includes/class-theseo-crawlerlog-admin.php:675
+msgid "The settings stay. Deleting the plugin removes the table and the settings as well."
+msgstr ""
+
+#: includes/class-theseo-crawlerlog-admin.php:434
+msgid "There is a real robots.txt file in the root of this site. WordPress serves that file as it is and never adds anything to it, so the block below will not be published. Copy it into that file by hand, or remove the file and let WordPress generate robots.txt."
+msgstr ""
+
+#: includes/class-theseo-crawlerlog-admin.php:131
+msgid "This deletes the whole log. There is no undo. Continue?"
+msgstr ""
+
+#: includes/class-theseo-crawlerlog-admin.php:393
+msgid "This is a log of fetches, nothing more. It does not say whether your site is quoted in ChatGPT, Perplexity or any other assistant, because that cannot be measured from your own server. A crawler is recognised by the user agent it sends, and a user agent can be claimed by anyone, so treat unusual peaks as a claim rather than as proof. Requests that never reach PHP, for example because a full page cache or a CDN answers them, are not in this log."
+msgstr ""
+
+#: includes/class-theseo-crawlerlog-admin.php:502
+msgid "This is what gets added"
+msgstr ""
+
+#: includes/class-theseo-crawlerlog-admin.php:440
+msgid "This site is set to discourage search engines, so WordPress writes Disallow: / for every crawler. The signals below are still added, but they sit behind a closed door."
+msgstr ""
+
+#: includes/class-theseo-crawlerlog-agents.php:390
+msgid "Training data"
+msgstr ""
+
+#: includes/class-theseo-crawlerlog-admin.php:622
+msgid "Two of these exist only as a robots.txt group. Google-Extended and Applebot-Extended are never sent in a request, so they can be given a signal but can never turn up in the log."
+msgstr ""
+
+#: includes/class-theseo-crawlerlog-admin.php:638
+msgid "What is stored"
+msgstr ""
+
+#: includes/class-theseo-crawlerlog-admin.php:391
+msgid "What this screen does not say"
+msgstr ""
+
+#: includes/class-theseo-crawlerlog-admin.php:689
+#: includes/class-theseo-crawlerlog-admin.php:771
+msgid "You do not have permission to do this."
+msgstr ""
+
+#: includes/class-theseo-crawlerlog-admin.php:237
+#: includes/class-theseo-crawlerlog-admin.php:406
+#: includes/class-theseo-crawlerlog-admin.php:522
+msgid "You do not have permission to open this page."
+msgstr ""
+
+#: includes/class-theseo-crawlerlog-admin.php:627
+msgid "Your own tokens"
+msgstr ""
+
+#: includes/class-theseo-crawlerlog-admin.php:461
+msgid "ai-input"
+msgstr ""
+
+#: includes/class-theseo-crawlerlog-admin.php:462
+msgid "ai-train"
+msgstr ""
+
+#: includes/class-theseo-crawlerlog-admin.php:483
+msgid "no"
+msgstr ""
+
+#: includes/class-theseo-crawlerlog-admin.php:481
+msgid "no statement"
+msgstr ""
+
+#: includes/class-theseo-crawlerlog-admin.php:615
+msgid "robots.txt only, never appears in a request"
+msgstr ""
+
+#: includes/class-theseo-crawlerlog-admin.php:460
+msgid "search"
+msgstr ""
+
+#: includes/class-theseo-crawlerlog-admin.php:482
+msgid "yes"
+msgstr ""
